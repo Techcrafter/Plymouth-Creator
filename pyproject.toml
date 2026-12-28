@@ -1,0 +1,19 @@
+[project]
+name = "plymouth-creator"
+version = "0.1.0"
+description = "Create Plymouth boot animations from an .mp4 video or PNG files"
+readme = "README.md"
+authors = [
+    { name = "Davis", email = "mrlunatic.davis@proton.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyside6>=6.12.1",
+]
+
+[project.scripts]
+plymouth-creator = "plymouth_creator:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
